@@ -1,5 +1,5 @@
 """
-README – Event Driven Smart Parking
+Olay Tabanlı Akılı Otopark Simülasyonu
 
 📌 Proje Bilgileri
 - Proje Adı: Event Driven Smart Parking
@@ -31,7 +31,7 @@ Bu proje, akıllı şehir uygulamaları kapsamında önemli bir adım olup, kabl
 """
 
 """
-README – Event Driven Smart Parking (English)
+Event Driven Smart Parking 
 
 📌 Project Information
 - Project Name: Event Driven Smart Parking
